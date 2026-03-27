@@ -1,0 +1,57 @@
+dicofre,distrito,unit_type,concelho,freguesia,slug_distrito,slug_concelho,slug_freguesia,populacao,elevacao_m,lat,lon,archetype,tier
+010103,Aveiro,district,Águeda,Aguada de Cima,aveiro,agueda,aguada-de-cima,3893,71.8,40.528322,-8.401485,CULTURA,standard
+010109,Aveiro,district,Águeda,Fermentelos,aveiro,agueda,fermentelos,3028,47.3,40.557423,-8.531237,CULTURA,standard
+020102,Beja,district,Aljustrel,Ervidel,beja,aljustrel,ervidel,917,136.5,37.952479,-8.086564,CULTURA,standard
+020103,Beja,district,Aljustrel,Messejana,beja,aljustrel,messejana,811,125.3,37.845777,-8.256997,CULTURA,standard
+030102,Braga,district,Amares,Barreiros,braga,amares,barreiros,739,67.3,41.614523,-8.399791,CULTURA,standard
+030104,Braga,district,Amares,Bico,braga,amares,bico,816,77.5,41.644261,-8.403937,CULTURA,standard
+040102,Bragança,district,Alfândega da Fé,Alfândega da Fé,braganca,alfandega-da-fe,alfandega-da-fe,1937,459.4,41.339903,-6.93877,CULTURA,standard
+040103,Bragança,district,Alfândega da Fé,Cerejais,braganca,alfandega-da-fe,cerejais,160,472.8,41.28124,-6.921606,CULTURA,basic
+050102,Castelo Branco,district,Belmonte,Caria,castelo-branco,belmonte,caria,1744,506.8,40.270277,-7.333199,CULTURA,standard
+050104,Castelo Branco,district,Belmonte,Inguias,castelo-branco,belmonte,inguias,606,474.7,40.327247,-7.304903,CULTURA,standard
+060102,Coimbra,district,Arganil,Arganil,coimbra,arganil,arganil,3827,282.6,40.210426,-8.046306,CULTURA,standard
+060104,Coimbra,district,Arganil,Benfeita,coimbra,arganil,benfeita,413,487.2,40.217519,-7.949252,RELAXAMENTO,vip
+070103,Évora,district,Alandroal,Santiago Maior,evora,alandroal,santiago-maior,1881,272.7,38.551143,-7.457612,CULTURA,standard
+070104,Évora,district,Alandroal,Capelins (Santo António),evora,alandroal,capelins-santo-antonio,398,176.9,38.505977,-7.350607,CULTURA,basic
+080102,Faro,district,Albufeira,Guia,faro,albufeira,guia,4758,22.4,37.107635,-8.304777,COSTA,standard
+080103,Faro,district,Albufeira,Paderne,faro,albufeira,paderne,3498,72.0,37.174237,-8.202939,CULTURA,standard
+090102,Guarda,district,Aguiar da Beira,Carapito,guarda,aguiar-da-beira,carapito,423,682.2,40.763361,-7.450978,RELAXAMENTO,basic
+090103,Guarda,district,Aguiar da Beira,Cortiçada,guarda,aguiar-da-beira,corticada,314,618.7,40.768438,-7.55321,CULTURA,basic
+440101,Ilha da Graciosa,island,Santa Cruz da Graciosa,Guadalupe,ilha-da-graciosa,santa-cruz-da-graciosa,guadalupe,987,147.7,39.052055,-28.047035,CULTURA,standard
+440102,Ilha da Graciosa,island,Santa Cruz da Graciosa,Luz,ilha-da-graciosa,santa-cruz-da-graciosa,luz,631,142.8,39.018723,-27.980452,CULTURA,standard
+310101,Ilha da Madeira,island,Calheta,Arco da Calheta,ilha-da-madeira,calheta,arco-da-calheta,2999,796.9,32.727857,-17.137196,CULTURA,standard
+310102,Ilha da Madeira,island,Calheta,Calheta,ilha-da-madeira,calheta,calheta,3188,766.8,32.745748,-17.156644,CULTURA,standard
+480101,Ilha das Flores,island,Lajes das Flores,Fajã Grande,ilha-das-flores,lajes-das-flores,faja-grande,220,229.5,39.456199,-31.254244,CULTURA,basic
+480102,Ilha das Flores,island,Lajes das Flores,Fajãzinha,ilha-das-flores,lajes-das-flores,fajazinha,71,455.9,39.428099,-31.237083,CULTURA,basic
+320101,Ilha de Porto Santo,island,Porto Santo,Porto Santo,ilha-de-porto-santo,porto-santo,porto-santo,5149,106.1,33.068801,-16.352269,CULTURA,vip
+410101,Ilha de Santa Maria,island,Vila do Porto,Almagreira,ilha-de-santa-maria,vila-do-porto,almagreira,616,181.9,36.958913,-25.106155,CULTURA,standard
+410102,Ilha de Santa Maria,island,Vila do Porto,Santa Bárbara,ilha-de-santa-maria,vila-do-porto,santa-barbara,370,240.8,36.99718,-25.06724,CULTURA,basic
+450101,Ilha de São Jorge,island,Calheta de São Jorge,Calheta,ilha-de-sao-jorge,calheta-de-sao-jorge,calheta,1275,197.5,38.606669,-28.022511,CULTURA,standard
+450102,Ilha de São Jorge,island,Calheta de São Jorge,Norte Pequeno,ilha-de-sao-jorge,calheta-de-sao-jorge,norte-pequeno,196,418.5,38.650469,-27.996706,CULTURA,basic
+420101,Ilha de São Miguel,island,Lagoa,Água de Pau,ilha-de-sao-miguel,lagoa,agua-de-pau,2919,137.8,37.725871,-25.510621,CULTURA,standard
+420102,Ilha de São Miguel,island,Lagoa,Cabouco,ilha-de-sao-miguel,lagoa,cabouco,1970,179.3,37.767672,-25.56206,CULTURA,standard
+490101,Ilha do Corvo,island,Corvo,Corvo,ilha-do-corvo,corvo,corvo,384,621.2,39.697987,-31.106739,CULTURA,basic
+470101,Ilha do Faial,island,Horta,Capelo,ilha-do-faial,horta,capelo,528,272.5,38.586132,-28.795592,CULTURA,standard
+470102,Ilha do Faial,island,Horta,Castelo Branco,ilha-do-faial,horta,castelo-branco,1258,171.6,38.531221,-28.729582,CULTURA,standard
+460101,Ilha do Pico,island,Lajes do Pico,Calheta de Nesquim,ilha-do-pico,lajes-do-pico,calheta-de-nesquim,318,245.3,38.409079,-28.098191,CULTURA,basic
+460102,Ilha do Pico,island,Lajes do Pico,Lajes do Pico,ilha-do-pico,lajes-do-pico,lajes-do-pico,1726,lat: 38.403693,38.403693,-28.266418,COSTA,standard
+430101,Ilha Terceira,island,Angra do Heroísmo,Altares,ilha-terceira,angra-do-heroismo,altares,849,273.7,38.778266,-27.286723,CULTURA,standard
+430102,Ilha Terceira,island,Angra do Heroísmo,Angra (Nossa Senhora da Conceição),ilha-terceira,angra-do-heroismo,angra-nossa-senhora-da-conceicao,3377,100.5,38.665503,-27.213389,CULTURA,standard
+100102,Leiria,district,Alcobaça,Alfeizerão,leiria,alcobaca,alfeizerao,3669,62.1,39.488683,-9.090607,CULTURA,standard
+100104,Leiria,district,Alcobaça,Bárrio,leiria,alcobaca,barrio,1411,173.2,39.548696,-9.019301,CULTURA,standard
+110106,Lisboa,district,Alenquer,Carnota,lisboa,alenquer,carnota,1565,195.1,39.035919,-9.069644,CULTURA,standard
+110107,Lisboa,district,Alenquer,Meca,lisboa,alenquer,meca,1617,144.9,39.082398,-9.041721,CULTURA,standard
+120101,Portalegre,district,Alter do Chão,Alter do Chão,portalegre,alter-do-chao,alter-do-chao,2016,272.5,39.186715,-7.654948,RELAXAMENTO,standard
+120102,Portalegre,district,Alter do Chão,Chancelaria,portalegre,alter-do-chao,chancelaria,382,152.1,39.254754,-7.795126,CULTURA,basic
+130103,Porto,district,Amarante,Ansiães,porto,amarante,ansiaes,516,796.8,41.248507,-7.932227,CULTURA,standard
+130107,Porto,district,Amarante,Candemil,porto,amarante,candemil,586,643.9,41.225887,-7.951616,CULTURA,standard
+140104,Santarém,district,Abrantes,Bemposta,santarem,abrantes,bemposta,1459,194.8,39.309148,-8.128001,CULTURA,standard
+140105,Santarém,district,Abrantes,Martinchel,santarem,abrantes,martinchel,488,190.5,39.515738,-8.309718,CULTURA,basic
+150104,Setúbal,district,Alcácer do Sal,Torrão,setubal,alcacer-do-sal,torrao,1936,66.9,38.267996,-8.280488,RELAXAMENTO,standard
+150105,Setúbal,district,Alcácer do Sal,São Martinho,setubal,alcacer-do-sal,sao-martinho,349,83.3,38.474705,-8.519811,CULTURA,basic
+160101,Viana do Castelo,district,Arcos de Valdevez,Aboim das Choças,viana-do-castelo,arcos-de-valdevez,aboim-das-chocas,295,115.8,41.925864,-8.452132,CULTURA,basic
+160102,Viana do Castelo,district,Arcos de Valdevez,Aguiã,viana-do-castelo,arcos-de-valdevez,aguia,707,140.7,41.884734,-8.445338,CULTURA,standard
+170101,Vila Real,district,Alijó,Alijó,vila-real,alijo,alijo,2584,536.5,41.27984,-7.45663,CULTURA,standard
+170107,Vila Real,district,Alijó,Favaios,vila-real,alijo,favaios,937,523.9,41.267803,-7.532302,CULTURA,vip
+180101,Viseu,district,Armamar,Aldeias,viseu,armamar,aldeias,307,608.4,41.112489,-7.715175,CULTURA,basic
+180104,Viseu,district,Armamar,Cimbres,viseu,armamar,cimbres,270,740.9,41.051078,-7.699195,CULTURA,basic
