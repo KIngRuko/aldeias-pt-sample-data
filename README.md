@@ -1,6 +1,6 @@
 # Aldeias Portuguesas Sample Data
 
-Small public sample dataset from [Aldeias Portuguesas](https://aldeiasportuguesas.pt).
+Small public sample dataset from [aldeiasportuguesas.pt](https://aldeiasportuguesas.pt).
 
 This repository publishes a limited, structured sample of Portuguese parishes for transparency and light reuse without exposing the full project.
 
